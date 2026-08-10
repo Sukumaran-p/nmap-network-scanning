@@ -42,3 +42,6 @@ The objective is to understand how security professionals identify live hosts, o
 
 ```bash
 nmap 192.168.1.10
+nmap -sV 192.168.1.10
+sudo nmap -O 192.168.1.10
+sudo nmap -A 192.168.1.10
